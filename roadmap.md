@@ -2,7 +2,8 @@
 - [x] Split the illustrative catalog by four categories and keep replacement pods in a separate collection and page.
 - [x] Use the four supplied category names with home-only category imagery, update navigation/filtering, and reduce gold saturation.
 - [x] Verify desktop/mobile navigation, filtering, detail pages and WhatsApp message.
-- [ ] Await Nic Salts product records from the owner.
+- [x] Restore the previously supplied Nic Salts product records.
+- [x] Restore all previously removed owner-supplied real shop products without replacing current products or replacement pods.
 - [x] Add fixed bottom-center query prompt and update floating WhatsApp message.
 - [x] Use supplied SEO phrases for Kota naturally without a scrolling keyword strip; clean logo outside its circle.
 - [x] Update homepage headings and spotlight copy, remove the four-value strip, and direct the spotlight inquiry to WhatsApp.

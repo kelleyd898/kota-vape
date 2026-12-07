@@ -1,3 +1,30 @@
+import iceKingBlueberryIce from "@/assets/products/417.webp";
+import iceKingBlackberryCranberry from "@/assets/products/419.webp";
+import p416 from "@/assets/products/416.webp";
+import p415 from "@/assets/products/415.webp";
+import p414 from "@/assets/products/414.webp";
+import p663 from "@/assets/products/663.webp";
+import p412 from "@/assets/products/412.webp";
+import p661 from "@/assets/products/661.webp";
+import p410 from "@/assets/products/410.webp";
+import p409 from "@/assets/products/409.webp";
+import p405 from "@/assets/products/405.webp";
+import p408 from "@/assets/products/408.webp";
+import c407 from "@/assets/products/407.webp";
+import moonNightStrawberryKiwiAsset from "@/assets/products/406.webp";
+import moonNightBlackberryCranberryAsset from "@/assets/products/404.webp";
+import moonNightBlueberryIceAsset from "@/assets/products/403.webp";
+import moonNightCoconutToastyAsset from "@/assets/products/402.webp";
+import caliburnG2 from '@/assets/products/38.webp';
+import caliburnGK3 from '@/assets/products/491.webp';
+import caliburnA2SAsset from '@/assets/products/501.webp';
+import caliburnG3LiteAsset from '@/assets/products/487.webp';
+import caliburnGK2Asset from '@/assets/products/509.webp';
+import caliburnA3Asset from '@/assets/products/503.webp';
+import caliburnXAsset from '@/assets/products/497.webp';
+import xros2Asset from '@/assets/products/797.webp';
+import luxeQsAsset from '@/assets/products/791.webp';
+import luxeQ2SeAsset from '@/assets/products/789.webp';
 import imgD1Cola from '@/assets/products/elf-d1-cola.webp';
 import imgIkColaIce from '@/assets/products/elf-ik-cola-ice.webp';
 import imgMnBrw from '@/assets/products/elf-mn-brw.webp';
@@ -84,3 +111,189 @@ export const elfBarProducts: Product[] = seeds.map((s) => ({
   ...(s.productDetails ? { productDetails: s.productDetails } : {}),
   ...(s.features ? { features: s.features } : {}),
 }));
+
+const iceKingRelated = ["elf-bar-ice-king-blueberry-ice-30k", "elf-bar-ice-king-blackberry-cranberry-30k"];
+
+elfBarProducts.push(
+{
+    id: 9,
+    slug: "elf-bar-ice-king-blueberry-ice-30k",
+    name: "Elf Bar Ice King – Blueberry Ice – 30K",
+    sku: null,
+    image: iceKingBlueberryIce,
+    price: 2199,
+    category: 'Elf Bar',
+    bestseller: false,
+    relatedProducts: ["elf-bar-ice-king-blackberry-cranberry-30k"],
+  },
+{
+    id: 10,
+    slug: "elf-bar-ice-king-blackberry-cranberry-30k",
+    name: "Elf Bar Ice King – Blackberry Cranberry – 30K",
+    sku: null,
+    image: iceKingBlackberryCranberry,
+    price: 2199,
+    category: 'Elf Bar',
+    bestseller: false,
+    relatedProducts: ["elf-bar-ice-king-blueberry-ice-30k"],
+  },
+{
+    id: 13,
+    slug: "elf-bar-ice-king-blueberry-raspberry-watermelon-30k",
+    name: "Elf Bar Ice King – Blueberry Raspberry Watermelon – 30K",
+    sku: null,
+    image: p416,
+    price: 2199,
+    category: 'Elf Bar',
+    bestseller: false,
+    relatedProducts: iceKingRelated,
+  },
+{
+    id: 15,
+    slug: "elf-bar-ice-king-grape-ice-30k",
+    name: "Elf Bar Ice King – Grape Ice – 30K",
+    sku: null,
+    image: p414,
+    price: 2199,
+    category: 'Elf Bar',
+    bestseller: false,
+    relatedProducts: iceKingRelated,
+  },
+{
+    id: 16,
+    slug: "elf-bar-ice-king-kiwi-passion-fruit-guava-30k",
+    name: "Elf Bar Ice King – Kiwi Passion Fruit Guava – 30K",
+    sku: null,
+    image: p663,
+    price: 2199,
+    category: 'Elf Bar',
+    bestseller: false,
+    relatedProducts: iceKingRelated,
+  },
+{
+    id: 17,
+    slug: "elf-bar-ice-king-passion-fruit-mango-ice-30k",
+    name: "Elf Bar Ice King – Passion Fruit Mango Ice – 30K",
+    sku: null,
+    image: p412,
+    price: 2199,
+    category: 'Elf Bar',
+    bestseller: false,
+    relatedProducts: iceKingRelated,
+  },
+{
+    id: 18,
+    slug: "elf-bar-ice-king-ribena-lychee-30k",
+    name: "Elf Bar Ice King – Ribena Lychee – 30K",
+    sku: null,
+    image: p661,
+    price: 2199,
+    category: 'Elf Bar',
+    bestseller: false,
+    relatedProducts: iceKingRelated,
+  },
+{
+    id: 19,
+    slug: "elf-bar-ice-king-strawberry-watermelon-30k",
+    name: "Elf Bar Ice King – Strawberry Watermelon – 30K",
+    sku: null,
+    image: p410,
+    price: 2199,
+    category: 'Elf Bar',
+    bestseller: false,
+    relatedProducts: iceKingRelated,
+  },
+{
+    id: 20,
+    slug: "elf-bar-ice-king-watermelon-ice-30k",
+    name: "Elf Bar Ice King – Watermelon Ice – 30K",
+    sku: null,
+    image: p409,
+    price: 2199,
+    category: 'Elf Bar',
+    bestseller: false,
+    relatedProducts: iceKingRelated,
+  },
+{
+    id: 22,
+    slug: "elf-bar-moon-night-40k-blackberry-ice",
+    name: "Elf Bar Moon Night 40K – Blackberry Ice",
+    sku: null,
+    image: p408,
+    price: 2999,
+    category: 'Elf Bar',
+    bestseller: false,
+    trending: false,
+    relatedProducts: iceKingRelated,
+  },
+{
+    id: 23,
+    slug: "elf-bar-moon-night-40k-peach-ice",
+    name: "Elf Bar Moon Night 40K – Peach Ice",
+    sku: null,
+    image: c407,
+    price: 2999,
+    category: 'Elf Bar',
+    bestseller: false,
+    trending: false,
+    relatedProducts: iceKingRelated,
+  },
+{
+    id: 40,
+    slug: "elf-bar-moon-night-40k-strawberry-kiwi-ice",
+    name: "Elf Bar Moon Night 40K – Strawberry Kiwi Ice",
+    sku: null,
+    image: moonNightStrawberryKiwiAsset,
+    price: 2999,
+    category: 'Elf Bar',
+    bestseller: false,
+    trending: false,
+    relatedProducts: ["elf-bar-moon-night-40k-blackberry-cranberry", "elf-bar-moon-night-40k-blueberry-ice"],
+  },
+{
+    id: 41,
+    slug: "elf-bar-moon-night-40k-blackberry-cranberry",
+    name: "Elf Bar MoonNight 40K – Blackberry Cranberry",
+    sku: null,
+    image: moonNightBlackberryCranberryAsset,
+    price: 2999,
+    category: 'Elf Bar',
+    bestseller: false,
+    trending: false,
+    relatedProducts: ["elf-bar-moon-night-40k-blueberry-ice", "elf-bar-moon-night-40k-strawberry-kiwi-ice"],
+  },
+{
+    id: 42,
+    slug: "elf-bar-moon-night-40k-blueberry-ice",
+    name: "Elf Bar MoonNight 40K – Blueberry Ice",
+    sku: null,
+    image: moonNightBlueberryIceAsset,
+    price: 2999,
+    category: 'Elf Bar',
+    bestseller: false,
+    trending: false,
+    relatedProducts: ["elf-bar-moon-night-40k-blackberry-cranberry", "elf-bar-moon-night-40k-coconut-toasty"],
+  },
+{
+    id: 43,
+    slug: "elf-bar-moon-night-40k-coconut-toasty",
+    name: "Elf Bar MoonNight 40K – Coconut Toasty",
+    sku: null,
+    image: moonNightCoconutToastyAsset,
+    price: 2999,
+    category: 'Elf Bar',
+    bestseller: false,
+    trending: false,
+    relatedProducts: ["elf-bar-moon-night-40k-blueberry-ice", "elf-bar-moon-night-40k-blackberry-cranberry"],
+  },
+{ id: 4, slug: 'caliburn-g2-pod-system-kit', name: 'Caliburn G2 Pod System Kit', sku: null, image: caliburnG2, price: 1149, category: 'Elf Bar', bestseller: false, relatedProducts: ['caliburn-gk3-25w-pod-system'] },
+{ id: 11, slug: 'caliburn-gk3-25w-pod-system', name: 'CALIBURN GK3 25W Pod System', sku: null, image: caliburnGK3, price: 4599, category: 'Elf Bar', bestseller: false, relatedProducts: ['caliburn-g2-pod-system-kit'] },
+{ id: 24, slug: 'uwell-caliburn-a2s-pod-system', name: 'Uwell Caliburn A2S Pod System', sku: null, image: caliburnA2SAsset, price: 2999, category: 'Elf Bar', bestseller: false, trending: false, relatedProducts: ['uwell-caliburn-g3-lite-25w-pod-system', 'caliburn-gk3-25w-pod-system'] },
+{ id: 25, slug: 'uwell-caliburn-g3-lite-25w-pod-system', name: 'Uwell Caliburn G3 Lite 25W Pod System', sku: null, image: caliburnG3LiteAsset, price: 2999, category: 'Elf Bar', bestseller: false, trending: false, relatedProducts: ['uwell-caliburn-a2s-pod-system', 'caliburn-gk3-25w-pod-system'] },
+{ id: 26, slug: 'uwell-caliburn-gk2-pod-system', name: 'Uwell Caliburn GK2 Pod System', sku: null, image: caliburnGK2Asset, price: 4299, category: 'Elf Bar', bestseller: false, relatedProducts: ['uwell-caliburn-a3-15w-pod-system-device', 'caliburn-gk3-25w-pod-system'] },
+{ id: 27, slug: 'uwell-caliburn-a3-15w-pod-system-device', name: 'Uwell Caliburn A3 15W Pod System Device', sku: null, image: caliburnA3Asset, price: 3699, category: 'Elf Bar', bestseller: false, relatedProducts: ['uwell-caliburn-gk2-pod-system', 'uwell-caliburn-x-20w-pod-system'] },
+{ id: 28, slug: 'uwell-caliburn-x-20w-pod-system', name: 'Uwell Caliburn X 20W Pod System', sku: null, image: caliburnXAsset, price: 4299, category: 'Elf Bar', bestseller: false, relatedProducts: ['uwell-caliburn-gk2-pod-system', 'uwell-caliburn-a3-15w-pod-system-device'] },
+{ id: 30, slug: 'vaporesso-xros-2-16w-pod-system', name: 'Vaporesso XROS 2 16W Pod System', sku: null, image: xros2Asset, price: 3700, category: 'Elf Bar', bestseller: false, relatedProducts: ['vaporesso-luxe-qs', 'vaporesso-luxe-q2-se'] },
+{ id: 31, slug: 'vaporesso-luxe-qs', name: 'Vaporesso Luxe QS', sku: null, image: luxeQsAsset, price: 3699, category: 'Elf Bar', bestseller: false, relatedProducts: ['vaporesso-xros-2-16w-pod-system', 'vaporesso-luxe-q2-se'] },
+{ id: 32, slug: 'vaporesso-luxe-q2-se', name: 'Vaporesso LUXE Q2 SE', sku: null, image: luxeQ2SeAsset, price: 3699, category: 'Elf Bar', bestseller: false, relatedProducts: ['vaporesso-luxe-qs', 'vaporesso-xros-2-16w-pod-system'] }
+);

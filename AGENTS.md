@@ -15,3 +15,4 @@
 - Model a product's previous price as optional catalog data and render it only when supplied, so sale pricing stays consistent across cards and details.
 - Build product WhatsApp links from the current page origin and the centrally configured business number; never embed a guessed domain or number.
 - Drive the city dropdown, home city tiles, and city catalog pages from the shared city data module so city names and destinations remain consistent.
+- Restore historical catalog entries by slug with current records taking precedence; keep mixed device entries in the existing device collection and nicotine salts in their category module to avoid duplicate products or extra categories.
