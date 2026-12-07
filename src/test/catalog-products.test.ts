@@ -67,15 +67,12 @@ describe('Homepage product collection', () => {
     }
   });
 
-  it('shows every main-catalog product exactly once across the homepage sections', () => {
-    const homepageSlugs = [
-      ...homeTrendingProducts,
-      ...homeBestSellerProducts,
-      ...homeCollectionProducts,
-    ].map((product) => product.slug);
+  it('shows all 67 main-catalog products exactly once in Premium Collection', () => {
+    const collectionSlugs = homeCollectionProducts.map((product) => product.slug);
 
-    expect(new Set(homepageSlugs).size).toBe(homepageSlugs.length);
-    expect(homepageSlugs.sort()).toEqual(homeCatalogProducts.map((product) => product.slug).sort());
+    expect(homeCollectionProducts).toHaveLength(67);
+    expect(new Set(collectionSlugs).size).toBe(67);
+    expect(collectionSlugs.sort()).toEqual(homeCatalogProducts.map((product) => product.slug).sort());
     expect(homeCatalogProducts.map((product) => product.slug).sort()).toEqual(
       products.map((product) => product.slug).sort(),
     );

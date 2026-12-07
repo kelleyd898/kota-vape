@@ -8,9 +8,5 @@ export const homeCatalogProducts = products.filter((product) => mainShopCategori
 export const homeTrendingProducts = homeCatalogProducts.filter((product) => product.trending);
 export const homeBestSellerProducts = homeCatalogProducts.filter((product) => product.bestseller);
 
-const featuredSlugs = new Set(
-  [...homeTrendingProducts, ...homeBestSellerProducts].map((product) => product.slug),
-);
-
-// Show the rest of the range without repeating products already featured above.
-export const homeCollectionProducts = homeCatalogProducts.filter((product) => !featuredSlugs.has(product.slug));
+// Premium Collection includes the entire main-shop range, including featured products.
+export const homeCollectionProducts = homeCatalogProducts;
