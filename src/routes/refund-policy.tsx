@@ -1,6 +1,8 @@
+import { pageSeo } from '@/config/seo';
 import { createFileRoute } from '@tanstack/react-router';
 export const Route = createFileRoute('/refund-policy')({
-  head: () => ({ meta: [{ title: 'Refund and Returns Policy | ALL INDIA VAPE SERVICE SHOP' }, { name: 'description', content: 'Refund and returns policy: return window, eligibility, defective products, refund timelines and exchanges.' }, { property: 'og:title', content: 'Refund and Returns Policy | ALL INDIA VAPE SERVICE SHOP' }, { property: 'og:description', content: 'Return window, eligibility, defective products, refund timelines and exchanges.' }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' }] }),
+  staticData: { sitemap: true },
+  head: () => pageSeo({ title: 'Refund and Returns Policy | ALL INDIA VAPE SERVICE SHOP', description: 'Refund and returns policy of ALL INDIA VAPE SERVICE SHOP: return window, eligibility, defective products, refund timelines and exchanges.', path: '/refund-policy' }),
   component: RefundPolicy,
 });
 
@@ -8,7 +10,7 @@ const sections: { title: string; body: string[]; list?: string[] }[] = [
   {
     title: '1. Policy Overview',
     body: [
-      'This policy applies to all products purchased directly from Vape Shop Jaipur through our official website. We reserve the right to amend this policy at any time. Any changes will be posted on this page and will apply to orders placed after the modification date. Due to hygiene and health regulations, certain types of vaping products have restricted return eligibility.',
+      'This policy applies to all products purchased directly from ALL INDIA VAPE SERVICE SHOP through our official website. We reserve the right to amend this policy at any time. Any changes will be posted on this page and will apply to orders placed after the modification date. Due to hygiene and health regulations, certain types of vaping products have restricted return eligibility.',
     ],
   },
   {
@@ -100,7 +102,7 @@ function RefundPolicy() {
       <p className="eyebrow">Policy</p>
       <h1 className="section-title mb-6 text-primary">Refund and Returns Policy</h1>
       <div className="space-y-6 text-muted-foreground leading-8">
-        <p>At Vape Shop Jaipur, your satisfaction is our top priority. We strive to provide premium vaping products to our adult customers. However, we understand that there may be occasions where you need to return an item or request a refund. This detailed Refund and Returns Policy outlines the conditions, timeframes, and processes for returning products purchased from our platform, http://vapeshopjaipur1.com.</p>
+        <p>At ALL INDIA VAPE SERVICE SHOP, your satisfaction is our top priority. We strive to provide premium vaping products to our adult customers. However, we understand that there may be occasions where you need to return an item or request a refund. This detailed Refund and Returns Policy outlines the conditions, timeframes, and processes for returning products purchased from our platform, https://kota-vape.lovable.app.</p>
         <p>Our policy is designed to be fair, transparent, and compliant with consumer protection standards, while also recognizing the specific nature of consumable and electronic vaping products. Please read this policy carefully before making a purchase.</p>
         <div className="border border-border bg-surface p-6">
           <h2 className="font-display text-2xl text-primary mb-3">Table of Contents</h2>

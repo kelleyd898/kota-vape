@@ -21,6 +21,7 @@ import { Route as RefundPolicyRouteImport } from './routes/refund-policy'
 import { Route as ReplacementPodsRouteImport } from './routes/replacement-pods'
 import { Route as ShippingPolicyRouteImport } from './routes/shipping-policy'
 import { Route as ShopRouteImport } from './routes/shop'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as WhatsappRedirectRouteImport } from './routes/whatsapp-redirect'
 import { Route as ProductSlugRouteImport } from './routes/product.$slug'
@@ -86,6 +87,11 @@ const ShopRoute = ShopRouteImport.update({
   path: '/shop',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
@@ -120,6 +126,7 @@ export interface FileRoutesByFullPath {
   '/replacement-pods': typeof ReplacementPodsRoute
   '/shipping-policy': typeof ShippingPolicyRoute
   '/shop': typeof ShopRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/terms': typeof TermsRoute
   '/whatsapp-redirect': typeof WhatsappRedirectRoute
   '/product/$slug': typeof ProductSlugRoute
@@ -138,6 +145,7 @@ export interface FileRoutesByTo {
   '/replacement-pods': typeof ReplacementPodsRoute
   '/shipping-policy': typeof ShippingPolicyRoute
   '/shop': typeof ShopRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/terms': typeof TermsRoute
   '/whatsapp-redirect': typeof WhatsappRedirectRoute
   '/product/$slug': typeof ProductSlugRoute
@@ -157,6 +165,7 @@ export interface FileRoutesById {
   '/replacement-pods': typeof ReplacementPodsRoute
   '/shipping-policy': typeof ShippingPolicyRoute
   '/shop': typeof ShopRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/terms': typeof TermsRoute
   '/whatsapp-redirect': typeof WhatsappRedirectRoute
   '/product/$slug': typeof ProductSlugRoute
@@ -177,6 +186,7 @@ export interface FileRouteTypes {
     | '/replacement-pods'
     | '/shipping-policy'
     | '/shop'
+    | '/sitemap.xml'
     | '/terms'
     | '/whatsapp-redirect'
     | '/product/$slug'
@@ -195,6 +205,7 @@ export interface FileRouteTypes {
     | '/replacement-pods'
     | '/shipping-policy'
     | '/shop'
+    | '/sitemap.xml'
     | '/terms'
     | '/whatsapp-redirect'
     | '/product/$slug'
@@ -213,6 +224,7 @@ export interface FileRouteTypes {
     | '/replacement-pods'
     | '/shipping-policy'
     | '/shop'
+    | '/sitemap.xml'
     | '/terms'
     | '/whatsapp-redirect'
     | '/product/$slug'
@@ -232,6 +244,7 @@ export interface RootRouteChildren {
   ReplacementPodsRoute: typeof ReplacementPodsRoute
   ShippingPolicyRoute: typeof ShippingPolicyRoute
   ShopRoute: typeof ShopRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   TermsRoute: typeof TermsRoute
   WhatsappRedirectRoute: typeof WhatsappRedirectRoute
   ProductSlugRoute: typeof ProductSlugRoute
@@ -324,6 +337,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ShopRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/terms': {
       id: '/terms'
       path: '/terms'
@@ -368,6 +388,7 @@ const rootRouteChildren: RootRouteChildren = {
   ReplacementPodsRoute: ReplacementPodsRoute,
   ShippingPolicyRoute: ShippingPolicyRoute,
   ShopRoute: ShopRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   TermsRoute: TermsRoute,
   WhatsappRedirectRoute: WhatsappRedirectRoute,
   ProductSlugRoute: ProductSlugRoute,

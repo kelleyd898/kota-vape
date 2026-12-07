@@ -1,3 +1,4 @@
+import { SITE_NAME, absoluteUrl, breadcrumbJsonLd, pageSeo } from '@/config/seo';
 import { createFileRoute, Link, notFound } from '@tanstack/react-router';
 import { useState, useEffect } from 'react';
 import { CheckCircle2, ChevronRight, MessageCircle, Star } from 'lucide-react';
@@ -10,13 +11,36 @@ import paymentStrip from '@/assets/paymentstrip.png';
 import { contact } from '@/config/contact';
 export const Route = createFileRoute('/product/$slug')({
   loader: ({ params }) => { const product = getProductBySlug(params.slug); if (!product) throw notFound(); return product; },
-  head: ({ loaderData }) => ({ meta: [
-    { title: loaderData ? `${loaderData.name} | ALL INDIA VAPE SERVICE SHOP` : 'Product not found | ALL INDIA VAPE SERVICE SHOP' },
-    { name: 'description', content: loaderData ? `View ${loaderData.name} in the ALL INDIA VAPE SERVICE SHOP catalog.` : 'Browse product information at ALL INDIA VAPE SERVICE SHOP.' },
-    { property: 'og:title', content: loaderData ? `${loaderData.name} | ALL INDIA VAPE SERVICE SHOP` : 'Product not found | ALL INDIA VAPE SERVICE SHOP' },
-    { property: 'og:description', content: loaderData ? `View ${loaderData.name} in the ALL INDIA VAPE SERVICE SHOP catalog.` : 'Explore our catalog.' },
-    { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' },
-  ] }),
+  staticData: { sitemap: true },
+  head: ({ loaderData, params }) => {
+    if (!loaderData) return pageSeo({ title: 'Product not found | ALL INDIA VAPE SERVICE SHOP', description: 'Browse product information at ALL INDIA VAPE SERVICE SHOP.', path: `/product/${params.slug}`, noindex: true });
+    const path = `/product/${loaderData.slug}`;
+    const priceText = loaderData.price === null ? '' : ` at ₹${loaderData.price.toLocaleString('en-IN')}`;
+    const seo = pageSeo({
+      title: `${loaderData.name} | Buy Online in India | ALL INDIA VAPE SERVICE SHOP`,
+      description: `Buy ${loaderData.name} online${priceText} from ALL INDIA VAPE SERVICE SHOP. ${loaderData.category} with all India delivery — order on WhatsApp.`,
+      path,
+      type: 'product',
+    });
+    return {
+      ...seo,
+      scripts: [
+        {
+          type: 'application/ld+json',
+          children: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Product',
+            name: loaderData.name,
+            image: absoluteUrl(loaderData.image),
+            category: loaderData.category,
+            url: absoluteUrl(path),
+            ...(loaderData.price === null ? {} : { offers: { '@type': 'Offer', price: loaderData.price, priceCurrency: 'INR', url: absoluteUrl(path), seller: { '@type': 'Organization', name: SITE_NAME } } }),
+          }),
+        },
+        breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Shop', path: '/shop' }, { name: loaderData.name, path }]),
+      ],
+    };
+  },
   component: ProductDetail,
 });
 const extraFeatures = ['Premium Quality', 'Secure Payments', 'Satisfaction Guarantee', 'Worldwide Shipping', 'Money Back Guarantee'];

@@ -1,3 +1,5 @@
+import { SITE_NAME, SITE_URL, absoluteUrl } from "@/config/seo";
+import { contact } from "@/config/contact";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -75,12 +77,51 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  staticData: { sitemap: false },
   head: () => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: SITE_NAME },
+      { property: "og:locale", content: "en_IN" },
       { name: "twitter:card", content: "summary_large_image" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": `${SITE_URL}/#organization`,
+              name: SITE_NAME,
+              alternateName: "All India Vape Shop",
+              url: SITE_URL,
+              logo: absoluteUrl("/favicon.png"),
+              email: contact.email,
+              areaServed: "IN",
+              contactPoint: {
+                "@type": "ContactPoint",
+                contactType: "customer service",
+                telephone: contact.whatsapp.replace(/\s/g, ""),
+                email: contact.email,
+                areaServed: "IN",
+                availableLanguage: ["en", "hi"],
+              },
+            },
+            {
+              "@type": "WebSite",
+              "@id": `${SITE_URL}/#website`,
+              name: SITE_NAME,
+              url: SITE_URL,
+              inLanguage: "en-IN",
+              publisher: { "@id": `${SITE_URL}/#organization` },
+            },
+          ],
+        }),
+      },
     ],
     links: [
       {

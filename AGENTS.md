@@ -17,3 +17,4 @@
 - Drive the city dropdown, home city tiles, and city catalog pages from the shared city data module so city names and destinations remain consistent.
 - Restore historical catalog entries by slug with current records taking precedence; keep mixed device entries in the existing device collection and nicotine salts in their category module to avoid duplicate products or extra categories.
 - Keep the visible homepage keyword list in its own configuration module, separate from search metadata, so keyword-section changes do not alter page titles or descriptions.
+- Build every page's title, description, canonical and share tags through `pageSeo` in `src/config/seo.ts`, and give each route a `staticData.sitemap` decision, so the public address and sitemap stay consistent.

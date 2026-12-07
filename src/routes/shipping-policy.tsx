@@ -1,6 +1,8 @@
+import { pageSeo } from '@/config/seo';
 import { createFileRoute } from '@tanstack/react-router';
 export const Route = createFileRoute('/shipping-policy')({
-  head: () => ({ meta: [{ title: 'Shipping Policy | ALL INDIA VAPE SERVICE SHOP' }, { name: 'description', content: 'Shipping policy: order processing times, shipping rates, delivery estimates and age verification at delivery.' }, { property: 'og:title', content: 'Shipping Policy | ALL INDIA VAPE SERVICE SHOP' }, { property: 'og:description', content: 'Order processing times, shipping rates, delivery estimates and age verification at delivery.' }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' }] }),
+  staticData: { sitemap: true },
+  head: () => pageSeo({ title: 'Shipping Policy | All India Delivery | ALL INDIA VAPE SERVICE SHOP', description: 'Shipping policy of ALL INDIA VAPE SERVICE SHOP: order processing times, shipping rates, delivery estimates across India and age verification at delivery.', path: '/shipping-policy' }),
   component: ShippingPolicy,
 });
 
@@ -67,7 +69,7 @@ function ShippingPolicy() {
       <p className="eyebrow">Policy</p>
       <h1 className="section-title mb-6 text-primary">Shipping Policy</h1>
       <div className="space-y-6 text-muted-foreground leading-8">
-        <p>Welcome to the official Shipping Policy of Vape Shop Jaipur. We know that when you order premium vaping products, you want them delivered securely and as quickly as possible. This policy outlines our order processing times, shipping rates, delivery estimates, and important guidelines regarding the safe transit of our products across India. Please review this information carefully before placing your order on http://vapeshopjaipur1.com.</p>
+        <p>Welcome to the official Shipping Policy of ALL INDIA VAPE SERVICE SHOP. We know that when you order premium vaping products, you want them delivered securely and as quickly as possible. This policy outlines our order processing times, shipping rates, delivery estimates, and important guidelines regarding the safe transit of our products across India. Please review this information carefully before placing your order on https://kota-vape.lovable.app.</p>
         <div className="border border-border bg-surface p-6">
           <h2 className="font-display text-2xl text-primary mb-3">Table of Contents</h2>
           <ol className="list-decimal list-inside space-y-1 text-sm leading-7 text-primary">

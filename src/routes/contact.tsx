@@ -1,3 +1,4 @@
+import { pageSeo } from '@/config/seo';
 import { whatsAppUrl } from '@/lib/whatsapp';
 import { createFileRoute } from '@tanstack/react-router';
 import { Mail, MessageCircle } from 'lucide-react';
@@ -17,16 +18,8 @@ const toc = [
 ];
 
 export const Route = createFileRoute('/contact')({
-  head: () => ({
-    meta: [
-      { title: 'Contact Us | ALL INDIA VAPE SERVICE SHOP' },
-      { name: 'description', content: 'Contact ALL INDIA VAPE SERVICE SHOP — email and WhatsApp support, support hours, delivery areas, and wholesale inquiries.' },
-      { property: 'og:title', content: 'Contact Us | ALL INDIA VAPE SERVICE SHOP' },
-      { property: 'og:description', content: 'Questions about products, orders, or wholesale? Reach our support team by email or WhatsApp.' },
-      { property: 'og:type', content: 'website' },
-      { name: 'twitter:card', content: 'summary_large_image' },
-    ],
-  }),
+  staticData: { sitemap: true },
+  head: () => pageSeo({ title: 'Contact Us | ALL INDIA VAPE SERVICE SHOP', description: 'Contact ALL INDIA VAPE SERVICE SHOP by WhatsApp or email for orders, delivery questions, support hours and wholesale inquiries across India.', path: '/contact' }),
   component: Contact,
 });
 

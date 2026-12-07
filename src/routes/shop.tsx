@@ -1,3 +1,4 @@
+import { pageSeo } from '@/config/seo';
 import { createFileRoute, Link } from '@tanstack/react-router';
 import { zodValidator, fallback } from '@tanstack/zod-adapter';
 import { z } from 'zod';
@@ -8,25 +9,26 @@ import { products } from '@/data/products';
 import { categories } from '@/data/categories';
 
 const shopSearchSchema = z.object({
-  q: fallback(z.string(), '').default(''),
-  category: fallback(z.string(), '').default(''),
-  sort: fallback(z.string(), 'featured').default('featured'),
-  page: fallback(z.number().int(), 1).default(1),
+  q: fallback(z.string().optional(), undefined),
+  category: fallback(z.string().optional(), undefined),
+  sort: fallback(z.string().optional(), undefined),
+  page: fallback(z.number().int().optional(), undefined),
 });
 
 export const Route = createFileRoute('/shop')({
   validateSearch: zodValidator(shopSearchSchema),
-  head: () => ({ meta: [{ title: 'Premium Vape Store India | ALL INDIA VAPE SERVICE SHOP Catalog' }, { name: 'description', content: 'Explore the premium vape store India catalog of device and pod profiles, organized by category for adults researching products.' }, { property: 'og:title', content: 'Premium Vape Store India | ALL INDIA VAPE SERVICE SHOP Catalog' }, { property: 'og:description', content: 'Explore device and pod profiles by category across India.' }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' }] }),
+  head: () => pageSeo({ title: 'Vape Shop Online India | Elf Bar, IGET Vape, Nic Salts & Terra', description: 'Shop vapes online in India at ALL INDIA VAPE SERVICE SHOP: Elf Bar, IGET Vape, Nic Salts and Terra with clear prices, all India delivery and WhatsApp ordering.', path: '/shop' }),
+  staticData: { sitemap: true },
   component: Shop,
 });
 
 function Shop() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
-  const query = search.q;
-  const category = search.category;
-  const sort = search.sort;
-  const page = search.page;
+  const query = search.q ?? '';
+  const category = search.category ?? '';
+  const sort = search.sort ?? 'featured';
+  const page = search.page ?? 1;
   const setParam = (patch: Partial<{ q: string; category: string; sort: string; page: number }>) => {
     navigate({
       to: '.',

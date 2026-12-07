@@ -1,6 +1,8 @@
+import { pageSeo } from '@/config/seo';
 import { createFileRoute } from '@tanstack/react-router';
 export const Route = createFileRoute('/privacy-policy')({
-  head: () => ({ meta: [{ title: 'Privacy Policy | ALL INDIA VAPE SERVICE SHOP' }, { name: 'description', content: 'Privacy policy: how we collect, use, and safeguard your personal information.' }, { property: 'og:title', content: 'Privacy Policy | ALL INDIA VAPE SERVICE SHOP' }, { property: 'og:description', content: 'How we collect, use, and safeguard your personal information.' }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' }] }),
+  staticData: { sitemap: true },
+  head: () => pageSeo({ title: 'Privacy Policy | ALL INDIA VAPE SERVICE SHOP', description: 'Privacy policy of ALL INDIA VAPE SERVICE SHOP: how we collect, use and safeguard your personal information.', path: '/privacy-policy' }),
   component: PrivacyPolicy,
 });
 
@@ -8,7 +10,7 @@ const sections: { title: string; body: string[] }[] = [
   {
     title: '1. Who We Are',
     body: [
-      'Our website address is: http://vapeshopjaipur1.com. We are a premium e-commerce platform dedicated to providing high-quality vaping products and accessories to our adult customers in Jaipur and across India. Protecting your personal and financial information is our top priority.',
+      'Our website address is: https://kota-vape.lovable.app. We are a premium e-commerce platform dedicated to providing high-quality vaping products and accessories to our adult customers in Jaipur and across India. Protecting your personal and financial information is our top priority.',
     ],
   },
   {
@@ -80,7 +82,7 @@ function PrivacyPolicy() {
       <p className="eyebrow">Policy</p>
       <h1 className="section-title mb-6 text-primary">Privacy Policy</h1>
       <div className="space-y-6 text-muted-foreground leading-8">
-        <p>Welcome to the official Privacy Policy of Vape Shop Jaipur. Your privacy is critically important to us, and we are committed to protecting the personal information you share with us while browsing or shopping on our platform. This document explains how we collect, use, and safeguard your data, ensuring a secure experience for all our customers.</p>
+        <p>Welcome to the official Privacy Policy of ALL INDIA VAPE SERVICE SHOP. Your privacy is critically important to us, and we are committed to protecting the personal information you share with us while browsing or shopping on our platform. This document explains how we collect, use, and safeguard your data, ensuring a secure experience for all our customers.</p>
         <div className="border border-border bg-surface p-6">
           <h2 className="font-display text-2xl text-primary mb-3">Table of Contents</h2>
           <ol className="list-decimal list-inside space-y-1 text-sm leading-7 text-primary">

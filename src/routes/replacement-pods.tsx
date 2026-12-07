@@ -1,3 +1,4 @@
+import { pageSeo } from '@/config/seo';
 import { createFileRoute, useNavigate } from '@tanstack/react-router';
 import { zodValidator, fallback } from '@tanstack/zod-adapter';
 import { z } from 'zod';
@@ -5,24 +6,18 @@ import { ProductCard } from '@/components/site/ProductCard';
 import { replacementPods } from '@/data/catalog/replacementPods';
 
 const podsSearchSchema = z.object({
-  sort: fallback(z.string(), 'latest').default('latest'),
+  sort: fallback(z.string().optional(), undefined),
 });
 
 export const Route = createFileRoute('/replacement-pods')({
   validateSearch: zodValidator(podsSearchSchema),
-  head: () => ({ meta: [
-    { title: 'Replacement Pods | ALL INDIA VAPE SERVICE SHOP' },
-    { name: 'description', content: 'Browse replacement pod references at ALL INDIA VAPE SERVICE SHOP.' },
-    { property: 'og:title', content: 'Replacement Pods | ALL INDIA VAPE SERVICE SHOP' },
-    { property: 'og:description', content: 'Explore replacement pod references and contact us to confirm details.' },
-    { property: 'og:type', content: 'website' },
-    { name: 'twitter:card', content: 'summary_large_image' },
-  ] }),
+  head: () => pageSeo({ title: 'Replacement Pods Online India | ALL INDIA VAPE SERVICE SHOP', description: 'Buy replacement pods online in India. Browse pod flavours and starter kits with prices and order on WhatsApp with all India delivery.', path: '/replacement-pods' }),
+  staticData: { sitemap: true },
   component: ReplacementPods,
 });
 
 function ReplacementPods() {
-  const { sort } = Route.useSearch();
+  const { sort = 'latest' } = Route.useSearch();
   const navigate = useNavigate({ from: '/replacement-pods' });
 
   const sorted = [...replacementPods].sort((a, b) => {

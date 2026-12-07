@@ -1,3 +1,4 @@
+import { breadcrumbJsonLd, pageSeo } from '@/config/seo';
 import { createFileRoute, Link, notFound } from '@tanstack/react-router';
 import { MapPin } from 'lucide-react';
 import { cities } from '@/data/cities';
@@ -11,17 +12,18 @@ export const Route = createFileRoute('/vape-in/$city')({
     if (!city) throw notFound();
     return city;
   },
-  head: ({ loaderData }) => {
-    const title = loaderData ? `Vape in ${loaderData.name} | ALL INDIA VAPE SERVICE SHOP` : 'City not found | ALL INDIA VAPE SERVICE SHOP';
-    const description = loaderData
-      ? `Explore ALL INDIA VAPE SERVICE SHOP product profiles and information for adults in ${loaderData.name}, ${loaderData.state}.`
-      : 'Explore the ALL INDIA VAPE SERVICE SHOP city catalog.';
-    return { meta: [
-      { title }, { name: 'description', content: description },
-      { property: 'og:title', content: title }, { property: 'og:description', content: description },
-      { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' },
-      ...(!loaderData ? [{ name: 'robots', content: 'noindex' }] : []),
-    ] };
+  staticData: { sitemap: true },
+  head: ({ loaderData, params }) => {
+    if (!loaderData) return pageSeo({ title: 'City not found | ALL INDIA VAPE SERVICE SHOP', description: 'Explore the ALL INDIA VAPE SERVICE SHOP city catalog.', path: `/vape-in/${params.city}`, noindex: true });
+    const path = `/vape-in/${loaderData.slug}`;
+    return {
+      ...pageSeo({
+        title: `Vape in ${loaderData.name} | Vape Shop & Delivery in ${loaderData.name}`,
+        description: `Looking for a vape shop in ${loaderData.name}, ${loaderData.state}? Browse Elf Bar, IGET Vape, Terra and replacement pods at ALL INDIA VAPE SERVICE SHOP and order on WhatsApp with all India delivery.`,
+        path,
+      }),
+      scripts: [breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: `Vape in ${loaderData.name}`, path }])],
+    };
   },
   component: CityCatalog,
 });

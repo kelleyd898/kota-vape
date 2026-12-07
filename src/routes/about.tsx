@@ -1,3 +1,4 @@
+import { pageSeo } from '@/config/seo';
 import { createFileRoute, Link } from '@tanstack/react-router';
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -12,16 +13,8 @@ const toc = [
 ];
 
 export const Route = createFileRoute('/about')({
-  head: () => ({
-    meta: [
-      { title: 'About Us | ALL INDIA VAPE SERVICE SHOP' },
-      { name: 'description', content: 'About ALL INDIA VAPE SERVICE SHOP: your local premium vape store — authenticity guarantee, hyper-local delivery in Jaipur, and nationwide reach.' },
-      { property: 'og:title', content: 'About Us | ALL INDIA VAPE SERVICE SHOP' },
-      { property: 'og:description', content: 'Your local destination for premium, authentic vaping products — Jaipur rooted, delivered nationwide.' },
-      { property: 'og:type', content: 'website' },
-      { name: 'twitter:card', content: 'summary_large_image' },
-    ],
-  }),
+  staticData: { sitemap: true },
+  head: () => pageSeo({ title: 'About Us | ALL INDIA VAPE SERVICE SHOP', description: 'About ALL INDIA VAPE SERVICE SHOP: a premium online vape store with an authenticity guarantee, secure packaging and delivery across India.', path: '/about' }),
   component: About,
 });
 

@@ -1,3 +1,4 @@
+import { pageSeo } from "@/config/seo";
 import { whatsAppUrl } from '@/lib/whatsapp';
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, BadgeCheck, MapPin, ShieldCheck, Sparkles, SearchCheck } from "lucide-react";
@@ -19,16 +20,8 @@ import heroImage from "@/assets/hero-vape.jpg";
 import imageOnRequest from "@/assets/image-on-request.webp";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: homeSeo.title },
-      { name: "description", content: homeSeo.description },
-      { property: "og:title", content: homeSeo.title },
-      { property: "og:description", content: homeSeo.description },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  staticData: { sitemap: true },
+  head: () => pageSeo({ title: homeSeo.title, description: homeSeo.description, path: '/' }),
   component: Home,
 });
 const spotlightWhatsAppUrl = contact.whatsapp
@@ -221,9 +214,9 @@ function Home() {
           </h2>
           <p className="text-muted-foreground leading-7 mt-6 max-w-lg">
             When evaluating high-end gear, build quality and chipset reliability are crucial. In our recent
-            deep-dive—inspired by the hardware teardowns seen on popular vape shop jaipur tech forums—we analyzed the
+            deep-dive—inspired by the hardware teardowns seen on popular vape tech forums—we analyzed the
             LUXE Q2 SE. This module features advanced airflow dynamics and a highly efficient battery retention system,
-            making it a top recommendation for our Hyderabad clients who demand durability and performance without
+            making it a top recommendation for our clients across India who demand durability and performance without
             compromise.
           </p>
           <Button asChild className="mt-8 w-fit uppercase tracking-widest text-xs">
