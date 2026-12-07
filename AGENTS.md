@@ -16,3 +16,4 @@
 - Build product WhatsApp links from the current page origin and the centrally configured business number; never embed a guessed domain or number.
 - Drive the city dropdown, home city tiles, and city catalog pages from the shared city data module so city names and destinations remain consistent.
 - Restore historical catalog entries by slug with current records taking precedence; keep mixed device entries in the existing device collection and nicotine salts in their category module to avoid duplicate products or extra categories.
+- Keep the visible homepage keyword list in its own configuration module, separate from search metadata, so keyword-section changes do not alter page titles or descriptions.

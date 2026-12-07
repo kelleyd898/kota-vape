@@ -14,6 +14,7 @@ import {
 import { cities } from "@/data/cities";
 import { contact } from "@/config/contact";
 import { homeSeo } from "@/config/homeSeo";
+import { homeKeywords } from "@/config/homeKeywords";
 import heroImage from "@/assets/hero-vape.jpg";
 import imageOnRequest from "@/assets/image-on-request.webp";
 
@@ -282,6 +283,18 @@ function Home() {
               </p>
             ))}
           </div>
+        </div>
+      </section>
+      <section className="border-t border-border py-10 md:py-12">
+        <div className="page-container">
+          <h2 className="section-title text-primary mb-6">Keywords</h2>
+          <ul className="flex flex-wrap gap-2">
+            {homeKeywords.map((keyword) => (
+              <li key={keyword} className="rounded-md border border-border bg-surface px-3 py-2 text-xs text-muted-foreground break-words max-w-full">
+                {keyword}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     </>
