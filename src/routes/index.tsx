@@ -57,6 +57,8 @@ function Home() {
           width={1536}
           height={1024}
           alt="Dark studio photograph of a premium pod device"
+          fetchPriority="high"
+          decoding="async"
           className="absolute inset-0 w-full h-full object-cover object-[72%_center] md:object-[62%_center] opacity-75"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-transparent" />
@@ -203,6 +205,9 @@ function Home() {
               src={imageOnRequest}
               alt="Vaporesso LUXE Q2 SE — image available on request"
               loading="lazy"
+              decoding="async"
+              width={288}
+              height={288}
               className="w-56 h-56 md:w-72 md:h-72 object-contain rounded-lg border border-border bg-background p-2"
             />
             <span className="review-badge absolute -top-3 left-4">Featured Review</span>

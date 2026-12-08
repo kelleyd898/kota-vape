@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button';
 import { categories } from '@/data/categories';
 import { cities } from '@/data/cities';
 import { contact } from '@/config/contact';
-import logoImage from '@/assets/logo.png';
+import logoImage from '@/assets/logo.webp';
 import { AllIndiaStrip } from '@/components/site/AllIndiaStrip';
 
 const consultationMessage = 'Hi, I need expert consultation regarding premium modules.';
@@ -37,7 +37,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
   return <div className="min-h-screen bg-background text-foreground">
     <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-xl">
       <div className="mx-auto max-w-7xl px-5 lg:px-8 h-[92px] grid grid-cols-[minmax(0,1fr)_auto] xl:grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 xl:gap-3">
-        <Link to="/" onClick={scrollToTop} className="min-w-0 leading-none group flex items-center" aria-label="All India Vape Service Shop home"><img src={logoImage} alt="All India Vape Service Shop logo" width={1024} height={1024} className="h-16 w-16 sm:h-[4.25rem] sm:w-[4.25rem] object-contain"/></Link>
+        <Link to="/" onClick={scrollToTop} className="min-w-0 leading-none group flex items-center" aria-label="All India Vape Service Shop home"><img src={logoImage} alt="All India Vape Service Shop logo" width={256} height={256} decoding="async" className="h-16 w-16 sm:h-[4.25rem] sm:w-[4.25rem] object-contain"/></Link>
         <nav aria-label="Main navigation" className="hidden xl:flex min-w-0 items-center justify-end gap-3 text-[11px] font-semibold uppercase tracking-[0.08em]">
           <Link to="/" onClick={scrollToTop} className="text-muted-foreground hover:text-foreground">Home</Link><Link to="/about" className="text-muted-foreground hover:text-foreground">About us</Link><Link to="/contact" className="text-muted-foreground hover:text-foreground">Contact us</Link><Link to="/shop" search={{ q: '', category: '' }} className="text-muted-foreground hover:text-foreground">Shop</Link>
           <div className="relative" data-navbar-dropdown><Button variant="ghost" size="sm" className="uppercase text-xs" aria-expanded={openDropdown === 'policy'} onClick={() => setOpenDropdown(openDropdown === 'policy' ? null : 'policy')}>Policy <ChevronDown size={13}/></Button><div className={`absolute top-full left-0 min-w-52 bg-surface border border-border p-2 shadow-xl transition-all ${openDropdown === 'policy' ? 'visible opacity-100' : 'invisible opacity-0'}`}><Link to="/shipping-policy" onClick={() => setOpenDropdown(null)} className="block px-3 py-2.5">Shipping Policy</Link><Link to="/refund-policy" onClick={() => setOpenDropdown(null)} className="block px-3 py-2.5">Refund and Returns Policy</Link><Link to="/privacy-policy" onClick={() => setOpenDropdown(null)} className="block px-3 py-2.5">Privacy Policy</Link></div></div>
