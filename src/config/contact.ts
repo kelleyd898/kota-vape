@@ -1,6 +1,6 @@
 export const contact = {
-  phone: '+91 88935 82108',
-  whatsapp: '+91 88935 82108',
+  phone: '+91 83978 43812',
+  whatsapp: '+91 83978 43812',
   email: 'allindiavapeserviceshop@gmail.com',
   location: 'Kota, Rajasthan',
 };
