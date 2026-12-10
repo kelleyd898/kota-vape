@@ -111,7 +111,6 @@ function Home() {
             <div key={i} className="flex shrink-0 gap-12 px-6">
               <span>⚡ Same Day Delivery</span>
               <span>🚚 48-Hour Fast Delivery</span>
-              <span>💵 Cash on Delivery Available</span>
               <span>✅ 100% Genuine Products</span>
               <span>🔥 Premium Vape Store</span>
             </div>

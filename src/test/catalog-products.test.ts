@@ -40,7 +40,6 @@ const suppliedProducts = [
 const suppliedDetails = [
   'Authentic product with warranty',
   'Free delivery in All over India',
-  'Cash on delivery available',
 ];
 
 describe('Homepage product collection', () => {
