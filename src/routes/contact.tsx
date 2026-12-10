@@ -126,7 +126,6 @@ function Contact() {
           <p className="mt-5 text-muted-foreground leading-8">To save you time, here are a few quick answers to our most common questions:</p>
           <ul className="mt-5 space-y-3 text-muted-foreground leading-7 list-disc pl-5">
             <li>How do I track my order? Once dispatched, you will receive a tracking link via email and SMS. You can also log into your account dashboard to view real-time updates.</li>
-            <li>Do you offer same-day delivery? Same-day delivery is subject to availability and specifically applies to select pin codes within our primary Jaipur local delivery zones.</li>
             <li>What is your return policy? We offer a 30-day return window for unopened and unused items. Please review our full Refund Policy page for specific details regarding electronic devices and e-liquids.</li>
           </ul>
         </section>

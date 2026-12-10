@@ -26,7 +26,7 @@ const sections = [
   {
     title: '3. Local Delivery in Jaipur',
     body: [
-      'For our customers residing in the Jaipur area, we offer a specialized local delivery service. Orders placed before our daily cut-off time may be eligible for same-day or next-day delivery. The availability of this service and the associated fees will be clearly displayed during the checkout process if your delivery address falls within our active local delivery zones.',
+      'For our customers residing in the Jaipur area, we offer a specialized local delivery service. Orders placed before our daily cut-off time may be eligible for next-day delivery. The availability of this service and the associated fees will be clearly displayed during the checkout process if your delivery address falls within our active local delivery zones.',
     ],
   },
   {

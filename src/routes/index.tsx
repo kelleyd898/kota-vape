@@ -109,7 +109,6 @@ function Home() {
         <div className="marquee-track text-[11px] uppercase font-bold tracking-[0.2em]">
           {Array.from({ length: 4 }).map((_, i) => (
             <div key={i} className="flex shrink-0 gap-12 px-6">
-              <span>⚡ Same Day Delivery</span>
               <span>🚚 48-Hour Fast Delivery</span>
               <span>✅ 100% Genuine Products</span>
               <span>🔥 Premium Vape Store</span>
