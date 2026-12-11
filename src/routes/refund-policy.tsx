@@ -102,7 +102,7 @@ function RefundPolicy() {
       <p className="eyebrow">Policy</p>
       <h1 className="section-title mb-6 text-primary">Refund and Returns Policy</h1>
       <div className="space-y-6 text-muted-foreground leading-8">
-        <p>At ALL INDIA VAPE SERVICE SHOP, your satisfaction is our top priority. We strive to provide premium vaping products to our adult customers. However, we understand that there may be occasions where you need to return an item or request a refund. This detailed Refund and Returns Policy outlines the conditions, timeframes, and processes for returning products purchased from our platform, https://kota-vape.lovable.app.</p>
+        <p>At ALL INDIA VAPE SERVICE SHOP, your satisfaction is our top priority. We strive to provide premium vaping products to our adult customers. However, we understand that there may be occasions where you need to return an item or request a refund. This detailed Refund and Returns Policy outlines the conditions, timeframes, and processes for returning products purchased from our platform, https://www.vipeshopnearme.in.</p>
         <p>Our policy is designed to be fair, transparent, and compliant with consumer protection standards, while also recognizing the specific nature of consumable and electronic vaping products. Please read this policy carefully before making a purchase.</p>
         <div className="border border-border bg-surface p-6">
           <h2 className="font-display text-2xl text-primary mb-3">Table of Contents</h2>

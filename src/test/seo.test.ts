@@ -2,6 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { pageSeo, SITE_URL } from '@/config/seo';
 
 describe('page search metadata', () => {
+  it('uses the deployed custom domain as the public site origin', () => {
+    expect(SITE_URL).toBe('https://www.vipeshopnearme.in');
+  });
+
   it('points the canonical and share address at the page itself', () => {
     const seo = pageSeo({ title: 'Shop', description: 'Shop page', path: '/shop' });
     expect(seo.links).toEqual([{ rel: 'canonical', href: `${SITE_URL}/shop` }]);

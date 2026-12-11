@@ -4,7 +4,7 @@ bnao website
 
 This project was built with [Lovable](https://lovable.dev).
 
-**Live app**: https://kota-vape.lovable.app
+**Live app**: https://www.vipeshopnearme.in
 
 ## Build with Lovable
 

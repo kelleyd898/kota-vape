@@ -1,6 +1,6 @@
 // Central search metadata helpers: every page builds its title, description,
 // canonical and share tags here so the public address stays in one place.
-export const SITE_URL = 'https://kota-vape.lovable.app';
+export const SITE_URL = 'https://www.vipeshopnearme.in';
 export const SITE_NAME = 'ALL INDIA VAPE SERVICE SHOP';
 
 export const absoluteUrl = (path: string) => new URL(path, SITE_URL).href;

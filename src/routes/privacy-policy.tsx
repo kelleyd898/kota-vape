@@ -10,7 +10,7 @@ const sections: { title: string; body: string[] }[] = [
   {
     title: '1. Who We Are',
     body: [
-      'Our website address is: https://kota-vape.lovable.app. We are a premium e-commerce platform dedicated to providing high-quality vaping products and accessories to our adult customers in Jaipur and across India. Protecting your personal and financial information is our top priority.',
+      'Our website address is: https://www.vipeshopnearme.in. We are a premium e-commerce platform dedicated to providing high-quality vaping products and accessories to our adult customers in Jaipur and across India. Protecting your personal and financial information is our top priority.',
     ],
   },
   {

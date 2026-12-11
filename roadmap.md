@@ -25,3 +25,4 @@
 - [x] Reduce the WhatsApp redirect wait for faster mobile handoff while retaining the conversion page.
 - [x] Replace Gurgaon/Delhi NCR wording with all-India wording in homepage title, hero and SEO section.
 - [x] Point the hero button to the shop page as "Browse Products" and remove the homepage Categories section.
+- [x] Replace the old Lovable address with https://www.vipeshopnearme.in across metadata, sitemap, robots, policies, documentation and tests.
